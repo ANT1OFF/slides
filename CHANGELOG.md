@@ -4,7 +4,9 @@ What changed upstream, newest first. Teams with their own copy read this before 
 Versions follow `v0.x` tags until the layout and APIs settle; anything that needs a change in your
 decks, library or themes is listed under **Upgrade notes**.
 
-## Unreleased (v0.1.0)
+## Unreleased
+
+## v0.1.0 (2026-11-28)
 
 First public version.
 
